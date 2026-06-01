@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الرحال | معدات تويوتا الصحراوية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="navbar-container">
+    <div class="navbar-left">
+      <div class="navbar-logo">
+        🚚
+        <span class="navbar-title">الرحال</span>
+      </div>
+      <div class="navbar-buttons">
+        <button class="action-btn fav-btn">
+          ❤️
+        </button>
+        <button class="action-btn cart-btn">
+          🛒
+        </button>
+      </div>
+    </div>
+    <div class="navbar-links">
+      <a href="#home" class="nav-link">الرئيسية</a>
+      <a href="#services" class="nav-link">الخدمات</a>
+      <a href="#products" class="nav-link">المنتجات</a>
+      <a href="#support" class="nav-link">الدعم الفني</a>
+      <a href="#subscribe" class="nav-link">اشتراك</a>
+    </div>
+    <button class="menu-button" onclick="toggleMenu()">
+      ☰
+    </button>
+  </div>
+  <div id="mobileMenu" class="mobile-menu">
+    <a href="#home" class="nav-link">الرئيسية</a>
+    <a href="#services" class="nav-link">الخدمات</a>
+    <a href="#products" class="nav-link">المنتجات</a>
+    <a href="#support" class="nav-link">الدعم الفني</a>
+    <a href="#subscribe" class="nav-link">اشتراك</a>
+  </div>
+</nav>
+<section id="home" class="hero-section">
+  <div class="hero-content">
+    <h1 class="hero-title">الرحال</h1>
+    <h1 class="hero-title">لتجهيز التويوتا الصحراوية</h1>
+    <p class="hero-description">حلول احترافية للطرق الوعرة والمغامرات</p>
+  </div>
+</section>
+<section id="services" class="section">
+  <h2 class="section-title">خدماتنا</h2>
+  <div class="container custom-padding">
+    <a href="#support" class="service-card">
+      <h3 class="service-title">دعم فني</h3>
+      <p class="service-description">استشارات ومساعدة 24/7</p>
+    </a>
+  </div>
+</section>
+<section id="products" class="section">
+  <h2 class="section-title">منتجاتنا</h2>
+  <div class="products-grid container custom-padding">
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/lambat.png" alt="كشافات LED" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">كشافات LED</h3>
+            <p class="product-desc">إضاءة قوية للطرق الصحراوية</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">450 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/sadam.webp" alt="صدامات رياضية" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">صدامات رياضية</h3>
+            <p class="product-desc">حماية قوية للطرق الوعرة</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">1,200 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/kema.jpg" alt="خيام سقف" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">خيام سقف</h3>
+            <p class="product-desc">للرحلات الطويلة والبر</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">2,500 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/raf.png" alt="سلة نقل علوية" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">سلة نقل علوية</h3>
+            <p class="product-desc">لحمل الأمتعة فوق السيارة</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">800 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/talaga.webp" alt="ثلاجات الرحلات" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">ثلاجات الرحلات</h3>
+            <p class="product-desc">ثلاجات كهربائية للرحلات</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">1,800 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/invertr.png" alt="إنفيرتر كهربائي" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">إنفيرتر كهربائي</h3>
+            <p class="product-desc">تحويل الكهرباء للسفر</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">650 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/oage.png" alt="الحماية السفلية" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">الحماية السفلية</h3>
+            <p class="product-desc">حماية المحرك والقير</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">550 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/gps.png" alt="GPS ملاحة" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">GPS ملاحة</h3>
+            <p class="product-desc">تحديد المواقع للرحلات</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">350 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/starlink.jpg" alt="ستارلينك" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">ستارلينك</h3>
+            <p class="product-desc">إنترنت في أي مكان</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">3,500 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/goma.jpg" alt="اطارات صحراوية" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">عجلات صحراوية</h3>
+            <p class="product-desc">إطارات للرمال والطرق الصعبة</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">900 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/kombresrgoma.jpg" alt="كومبريسر هواء" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">كومبريسر هواء</h3>
+            <p class="product-desc">نفخ الإطارات في الطرق الصحراوية</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">750 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-card-inner">
+        <div class="product-card-front">
+          <div class="product-image">
+            <input type="checkbox" class="product-checkbox" onclick="flipCard(this)">
+            <img src="images/led.png" alt="كواشف إضاءة" class="product-img">
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">كواشف إضاءة</h3>
+            <p class="product-desc">رؤية ليلية في البر</p>
+            <div class="product-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn" onclick="decreaseQuantity(this)">-</button>
+                <span class="quantity-display">1</span>
+                <button class="quantity-btn" onclick="increaseQuantity(this)">+</button>
+              </div>
+              <div class="product-price-actions">
+                <p class="product-price">400 د.ل</p>
+                <button class="action-btn fav-btn">
+                  ❤️
+                </button>
+                <button class="action-btn cart-btn">
+                  🛒
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="reviews" class="section">
+  <h2 class="section-title">آراء زبائننا</h2>
+  <div class="reviews-grid container custom-padding">
+    <div class="review-card">
+      <div class="review-stars">⭐⭐⭐⭐⭐</div>
+      <p class="review-text">تجربة رائعة مع الرحال. المعدات أصلية والأسعار مناسبة.</p>
+      <p class="review-author">- محمد الفيتوري</p>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">⭐⭐⭐⭐</div>
+      <p class="review-text">خدمة جيدة لكن التوصيل تأخر قليلاً. المعدات ممتازة.</p>
+      <p class="review-author">- عبدالله الشريف</p>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">⭐⭐⭐⭐⭐</div>
+      <p class="review-text">أفضل مكان لتجهيز السيارات الصحراوية. أنصح الجميع بهم.</p>
+      <p class="review-author">- سالم البنغازي</p>
+    </div>
+  </div>
+</section>
+<section id="support" class="section-white">
+  <h2 class="section-title">الدعم الفني</h2>
+  <div class="support-container custom-padding">
+    <div class="support-grid">
+      <div class="support-card">
+        <div class="support-icon">📞</div>
+        <h3 class="support-title">الهاتف</h3>
+        <p class="support-info">+218 911256224</p>
+        <button class="btn-primary">اتصل الآن</button>
+      </div>
+      <div class="support-card">
+        <div class="support-icon">📧</div>
+        <h3 class="support-title">البريد الإلكتروني</h3>
+        <p class="support-info">alrhal@gmail.com</p>
+        <button class="btn-primary">راسلنا</button>
+      </div>
+      <div class="support-card">
+        <div class="support-icon">💬</div>
+        <h3 class="support-title">واتساب</h3>
+        <p class="support-info">تواصل معنا عبر واتساب</p>
+        <button class="btn-primary">ابدأ المحادثة</button>
+      </div>
+    </div>
+    <div id="subscribe" class="subscribe-section">
+      <h3 class="subscribe-title">اشترك للحصول على خصم</h3>
+      <div class="subscribe-box">
+        <div class="subscribe-inputs">
+          <input type="text" id="name" placeholder="أدخل اسمك" class="subscribe-input">
+          <input type="email" id="email" placeholder="أدخل بريدك الإلكتروني" class="subscribe-input">
+        </div>
+        <a href="#" id="saveBtn" class="btn-primary">اشترك الآن</a>
+        <p class="phone-number">📞 +21891-0000000</p>
+        <div id="userData"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+// ================= LOCAL STORAGE =================
+
+const nameInput = document.getElementById("name");
+const emailInput = document.getElementById("email");
+const saveBtn = document.getElementById("saveBtn");
+const userData = document.getElementById("userData");
+
+// عرض البيانات
+function showData() {
+  const savedName = localStorage.getItem("name");
+  const savedEmail = localStorage.getItem("email");
+
+  if (savedName || savedEmail) {
+    userData.innerHTML = 
+      `<div class="saved-user">
+        <div class="user-header">
+          <strong>${savedName}</strong>
+          <button onclick="editData()" class="ml-2 text-xl">✏️</button>
+          <button onclick="deleteData()" class="ml-2 text-xl">🗑️</button>
+        </div>
+        <div class="user-email mt-2">${savedEmail}</div>
+      </div>`;
+  } else {
+    userData.innerHTML = "";
+  }
+}
+
+// تحميل البيانات عند فتح الصفحة
+window.addEventListener("load", () => {
+  nameInput.value = localStorage.getItem("name") || "";
+  emailInput.value = localStorage.getItem("email") || "";
+  showData();
+});
+
+// حفظ البيانات
+saveBtn.addEventListener("click", function (e) {
+  e.preventDefault();
+  localStorage.setItem("name", nameInput.value);
+  localStorage.setItem("email", emailInput.value);
+  showData();
+});
+
+// تعديل البيانات
+function editData() {
+  nameInput.value = localStorage.getItem("name") || "";
+  emailInput.value = localStorage.getItem("email") || "";
+  nameInput.focus();
+}
+
+// حذف البيانات
+function deleteData() {
+  localStorage.removeItem("name");
+  localStorage.removeItem("email");
+  nameInput.value = "";
+  emailInput.value = "";
+  showData();
+}
+
+// ================= دوال المنتجات =================
+
+function flipCard(checkbox) {
+  const card = checkbox.closest('.product-card');
+  card.classList.toggle('flipped');
+}
+
+function decreaseQuantity(btn) {
+  const display = btn.parentElement.querySelector('.quantity-display');
+  let quantity = parseInt(display.textContent);
+  if (quantity > 1) {
+    quantity--;
+    display.textContent = quantity;
+  }
+}
+
+function increaseQuantity(btn) {
+  const display = btn.parentElement.querySelector('.quantity-display');
+  let quantity = parseInt(display.textContent);
+  quantity++;
+  display.textContent = quantity;
+}
+
+// ================= دوال السلة والمفضلات =================
+
+const cartModal = document.getElementById('cartModal');
+const favoritesModal = document.getElementById('favoritesModal');
+
+function openCart() {
+  cartModal.classList.add('show');
+}
+
+function closeCart() {
+  cartModal.classList.remove('show');
+}
+
+function openFavorites() {
+  favoritesModal.classList.add('show');
+}
+
+function closeFavorites() {
+  favoritesModal.classList.remove('show');
+}
+
+// ================= القائمة المتنقلة =================
+
+const mobileMenu = document.getElementById('mobileMenu');
+
+function toggleMenu() {
+  mobileMenu.classList.toggle('show');
+}
+</script>
+</body>
+</html>
